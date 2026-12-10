@@ -18,14 +18,12 @@ but you'll need to make modifications in a few files:
 * ``pyproject.toml``
 * ``.github/workflows/testing-and-coverage.yml``
 * ``.github/workflows/smoke-test.yml``
-* ``.pre-commit-config.yaml``
 
 Additionally, we advise that unit tests be placed in the ``./tests`` directory.
 This is not a requirement, but the Continuous Integration and pre-commit checks
 will only look in that directory for tests. If you decide to keep your tests
 elsewhere, you should update the ``[tool.pytest.ini_options]`` section in
-``pyproject.toml`` with the new location so that CI and pre-commit will work as
-expected.
+``pyproject.toml`` with the new location so that CI will work as expected.
 
 It's also worth noting that if you want to write exploratory tests as you develop
 your code, but you *do not* want those tests to be included in automated test runs,
