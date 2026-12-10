@@ -37,6 +37,6 @@ jobs:
       with:
         extra_args: --all-files --verbose
       env:
-        SKIP: "check-lincc-frameworks-template-version,no-commit-to-branch,check-added-large-files,validate-pyproject,sphinx-build"
+        SKIP: "check-lincc-frameworks-template-version,no-commit-to-branch,check-added-large-files,validate-pyproject"
     - uses: pre-commit-ci/lite-action@062bca0919bc9d6e66755cc05074b70c77e111fc  # v1.2.0
       if: failure() && github.event_name == 'pull_request' && github.event.pull_request.draft == false
