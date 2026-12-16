@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier
-_commit: v2.2.0
+_commit: v2.3.5
 _src_path: gh:lincc-frameworks/python-project-template
 author_email: lincc-frameworks-team@lists.lsst.org
 author_name: LINCC Frameworks
@@ -11,6 +11,8 @@ enforce_style:
 - isort
 failure_notification: []
 include_benchmarks: false
+include_cli_files: false
+include_dev_guide: false
 include_docs: true
 include_notebooks: false
 mypy_type_checking: none
@@ -20,4 +22,11 @@ project_description: LINCC-Framework's best practices for python code organizati
 project_license: BSD
 project_name: python-project-template
 project_organization: lincc-frameworks
+python_versions:
+- '3.10'
+- '3.11'
+- '3.12'
+- '3.13'
+- '3.14'
+- '3.15'
 test_lowest_version: none
