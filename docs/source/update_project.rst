@@ -105,7 +105,7 @@ response, you can change it without having to edit the rest.
 
 .. code-block:: console
 
-    >> copier update --force --data <question_name>="new answer"
+    >> copier update --skip-answered --data <question_name>="new answer"
 
 This tells copier to use the previous answers for all questions except the one you want to
 update. Copier will not attempt to update the template, and it will not review 
@@ -117,7 +117,7 @@ following command:
 
 .. code-block:: console
 
-    >> copier update --force --data include_benchmarks=true
+    >> copier update --skip-answered --data include_benchmarks=true
 
 The full list of questions can be found 
 `here <https://github.com/lincc-frameworks/python-project-template/blob/main/copier.yml>`_.
