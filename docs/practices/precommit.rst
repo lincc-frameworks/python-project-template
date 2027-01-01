@@ -70,11 +70,6 @@ of these that are not useful for your project.
    * - mypy
      - Runs static type checking on python files in the src/ and tests/ directories. 
        *(Optionally installed when project is created.)*
-   * - Run unit tests
-     - Run all unit tests that are discovered by pytest.
-   * - Build documentation with Sphinx
-     - Ensures that automatically generated documentation and, optionally, jupyter notebooks 
-       can be built successfully.
 
 Many other pre-commit hooks exist, a partial list can be found in the pre-commit 
 `documentation <https://pre-commit.com/hooks.html>`_.

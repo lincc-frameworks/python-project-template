@@ -1,10 +1,10 @@
 
 repos:
     # Compare the local template version to the latest remote template version
-    # This hook should always pass. It will print a message if the local version 
+    # This hook should always pass. It will print a message if the local version
     # is out of date.
   - repo: https://github.com/lincc-frameworks/pre-commit-hooks
-    rev: 439dda8bd784f4aa721851ecec03877df286f6b5
+    rev: 439dda8bd784f4aa721851ecec03877df286f6b5  # v0.2.2
     hooks:
       - id: check-lincc-frameworks-template-version
         name: Check template version
@@ -42,10 +42,10 @@ repos:
         args: [--allow-multiple-documents]  # Allow multiple document format
         name: Validate YAML files
       - id: check-merge-conflict
-        name: Check for files that contain merge conflict strings
+        name: Check for merge conflicts
     # Verify that pyproject.toml is well formed
   - repo: https://github.com/abravalheri/validate-pyproject
-    rev: 17e12779811926f000bdfa1795f9e3735dd71ac3
+    rev: 17e12779811926f000bdfa1795f9e3735dd71ac3  # v0.26
     hooks:
       - id: validate-pyproject
         name: Validate pyproject.toml
@@ -58,7 +58,7 @@ repos:
         args: ["--verbose"]
     # Automatically sort the imports used in .py files
   - repo: https://github.com/pycqa/isort
-    rev: 9f905615631c545f5aea2516508109350d1d2f7d
+    rev: 9f905615631c545f5aea2516508109350d1d2f7d  # v9.0.2
     hooks:
       - id: isort
         name: Run isort
@@ -81,7 +81,7 @@ repos:
           ]
     # Analyze the code style and report code that doesn't adhere.
   - repo: https://github.com/psf/black
-    rev: 258e7dbf348bc23cb70b8cdf693481c04634ebcc
+    rev: 258e7dbf348bc23cb70b8cdf693481c04634ebcc  # v26.10.1
     hooks:
       - id: black-jupyter
         name: Format code using black
@@ -92,18 +92,4 @@ repos:
         # https://pre-commit.com/#top_level-default_language_version
         # This currently uses the default language version. Uncomment
         # the following line to use the max version.
-        # language_version: python{{ py.max(python_versions) }}
-    # Run unit tests, verify that they pass. Note that coverage is run against
-    # the ./src directory here because that is what will be committed. In the
-    # github workflow script, the coverage is run against the installed package
-    # and uploaded to Codecov by calling pytest like so:
-    # `python -m pytest --cov=<package_name> --cov-report=xml`
-  - repo: local
-    hooks:
-      - id: pytest-check
-        name: Run unit tests
-        description: Run unit tests with pytest.
-        entry: bash -c "if python -m pytest --co -qq; then python -m pytest --cov=./src --cov-report=html; fi"
-        language: system
-        pass_filenames: false
-        always_run: true
+        # language_version: python3.15

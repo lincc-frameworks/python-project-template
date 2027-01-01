@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier
-_commit: v2.2.0
+_commit: v2.3.5
 _src_path: gh:lincc-frameworks/python-project-template
 author_email: lincc-frameworks-team@lists.lsst.org
 author_name: LINCC Frameworks
@@ -11,6 +11,8 @@ enforce_style:
 - isort
 failure_notification: []
 include_benchmarks: false
+include_cli_files: false
+include_dev_guide: false
 include_docs: true
 include_notebooks: false
 mypy_type_checking: none
